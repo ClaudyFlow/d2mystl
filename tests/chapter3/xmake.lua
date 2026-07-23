@@ -4,7 +4,8 @@ target("chapter3_tests")
         "../test_metaInfo.cpp",
         "../test_array.cpp",
         "../test_iterator.cpp",
-        "../test_range.cpp"
+        "../test_range.cpp",
+        "../test_list.cpp"
     )
     if is_mode("debug") then
         add_files("../../src/chapter3/**.cppm")
